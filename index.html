@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+    <section class="form">
+        <div class="form__title">
+            <h2>Formulaire d'instruction</h2>
+        </div>
+        <form action="" method="get" class="form__container">
+            <div class="form__container_sub">
+                <label for="Name">Nom :</label>
+                <input type="text" id="lastname">
+                <p id="error_last-name" class="error-message"></p>
+            </div>
+            <div class="form__container_sub">
+                <label for="">Prénom :</label>
+                <input type="text" id="firstname">
+                <p id="error_first-name" class="error-message"></p>
+            </div>
+            <div class="form__container_sub">
+                <label for="">Email :</label>
+                <input type="email" id="email">
+                <p id="error_email" class="error-message"></p>
+            </div>
+            <div class="form__container_sub">
+                <label for="">Mot de passe :</label>
+                <input type="text" id="password">
+                <p id="error_password" class="error-message"></p>
+            </div>
+            <div class="form__container_sub">
+                <label for="">Âge :</label>
+                <input type="number" id="age">
+                <p id="error_age" class="error-message"></p>
+            </div>
+            <div class="form__container_sub">
+                <input type="submit" value="S'inscrire" id="form__container_sub_button">
+            </div>
+        </form>
+    </section>
+    </main>
+</body>
+</html>
